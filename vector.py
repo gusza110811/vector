@@ -76,6 +76,3 @@ class Vector2d:
     
     def __repr__(self):
         return f"Vector({self.x}, {self.y})"
-
-v = Vector2d(2,1)
-print(v.rotate(math.radians(90)))
